@@ -1,0 +1,6 @@
+{
+  "name": "LifeTrack",
+  "description": "The Gladiator Multi Gym & Sports Academy daily routine tracker and smart reminder app for hydration, diet, workouts, and monthly fees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

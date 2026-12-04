@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LifeTrack</string>
+    <string name="academy_name">The Gladiator Multi Gym &amp; Sports Academy</string>
+    <string name="academy_location">Kuttichal</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_water">Water</string>
+    <string name="nav_diet">Diet</string>
+    <string name="nav_gym">Gym</string>
+    <string name="nav_fees">Fees</string>
+    <string name="nav_settings">Settings</string>
+</resources>
